@@ -1,0 +1,14 @@
+{
+  "name": "csharp-claims-queue",
+  "title": "C Sharp Claims Queue",
+  "niche": "priority triage of insurance claim records",
+  "target_user": "operations analysts",
+  "primary_skill": "C Sharp business logic",
+  "secondary_skills": "queues, validation, explainable scoring",
+  "stack": ".NET, C Sharp",
+  "kind": "lang",
+  "workflow": "Read claims and order them by transparent urgency and completeness rules.",
+  "expected_output": "Prioritized queue with reasons.",
+  "logic": "claims",
+  "language": "C#"
+}
